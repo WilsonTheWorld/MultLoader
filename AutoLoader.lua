@@ -2814,6 +2814,7 @@ function Click.pos()
 end
 
 function Click.fire()
+    Click.lastFire = os.clock() -- para distinguir los clics simulados de los del usuario
     local btn = cfg.clicker.button == 2 and 1 or 0
     if Click.vim then
         local x, y = Click.pos()
@@ -2898,6 +2899,7 @@ svcConnect(UIS.InputBegan, function(input, gp)
         end
         if name == cfg.autokey.toggleKey then Extra.toggleKey() end
     elseif t == Enum.UserInputType.MouseButton1 then
+        if os.clock() - (Click.lastFire or 0) < 0.06 then return end -- clic simulado por el propio autoclicker
         if cfg.crosshair.pulse and not gp then Cross.pulse() end
         if Click.capPos and not gp then
             local mode = Click.capPos
@@ -3004,6 +3006,8 @@ end
 function Cross.pulse()
     local sc = Cross.scale
     if not (sc and sc.Parent) then return end
+    if os.clock() - (Cross.lastPulse or 0) < 0.12 then return end
+    Cross.lastPulse = os.clock()
     sc.Scale = 1.45
     TweenService:Create(sc, TweenInfo.new(0.14, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Scale = 1 }):Play()
 end
