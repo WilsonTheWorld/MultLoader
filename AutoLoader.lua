@@ -275,6 +275,66 @@ K("ck.off", "Autoclicker desactivado", "Autoclicker off", "Đã tắt tự độ
 K("ck.key_set", "Tecla del autoclicker: %s", "Autoclicker hotkey: %s", "Phím tự động click: %s", "Tecla do autoclicker: %s")
 K("ck.pt_set", "Punto fijo guardado: %d, %d", "Fixed point saved: %d, %d", "Đã lưu điểm cố định: %d, %d", "Ponto fixo salvo: %d, %d")
 K("ck.no_input", "Este executor no permite simular clics", "This executor cannot simulate clicks", "Executor này không thể giả lập click", "Este executor não permite simular cliques")
+K("ex.trigger", "Modo", "Mode", "Chế độ", "Modo")
+K("ex.trigger_d", "Alternar con la tecla o mantenerla pulsada", "Toggle with the key or hold it down", "Bật/tắt bằng phím hoặc giữ phím", "Alternar com a tecla ou mantê-la pressionada")
+K("ex.t_toggle", "Alternar", "Toggle", "Bật/tắt", "Alternar")
+K("ex.t_hold", "Mantener", "Hold", "Giữ phím", "Manter")
+K("ex.stop", "Detener tras (min)", "Stop after (min)", "Dừng sau (phút)", "Parar após (min)")
+K("ex.stop_d", "0 = no se detiene solo", "0 = never stops by itself", "0 = không tự dừng", "0 = não para sozinho")
+K("ex.sec_key", "TECLA AUTOMÁTICA", "AUTO KEY", "PHÍM TỰ ĐỘNG", "TECLA AUTOMÁTICA")
+K("ex.ak", "Pulsar tecla sola", "Auto key press", "Tự nhấn phím", "Pressionar tecla sozinho")
+K("ex.ak_d", "Repite una tecla (ej. E para recoger o interactuar)", "Repeats a key (e.g. E to collect or interact)", "Lặp lại một phím (vd. E để nhặt hoặc tương tác)", "Repete uma tecla (ex.: E para coletar ou interagir)")
+K("ex.ak_key", "Tecla a pulsar", "Key to press", "Phím cần nhấn", "Tecla a pressionar")
+K("ex.ak_key_d", "La que se repite", "The one that repeats", "Phím được lặp lại", "A que se repete")
+K("ex.ak_tog", "Tecla de activación", "Toggle hotkey", "Phím bật/tắt", "Tecla de ativação")
+K("ex.ak_tog_d", "Activa y desactiva la repetición", "Turns the repetition on and off", "Bật và tắt việc lặp", "Liga e desliga a repetição")
+K("ex.ak_ms", "Cada (ms)", "Every (ms)", "Mỗi (ms)", "A cada (ms)")
+K("ex.ak_ms_d", "Tiempo entre pulsaciones", "Time between presses", "Thời gian giữa các lần nhấn", "Tempo entre pressionamentos")
+K("ex.sec_cam", "CÁMARA", "CAMERA", "CAMERA", "CÂMERA")
+K("ex.fov", "Campo de visión", "Field of view", "Góc nhìn", "Campo de visão")
+K("ex.fov_d", "Mantiene el FOV que elijas", "Keeps the FOV you choose", "Giữ FOV bạn chọn", "Mantém o FOV escolhido")
+K("ex.fov_v", "Valor de FOV", "FOV value", "Giá trị FOV", "Valor do FOV")
+K("ex.fov_v_d", "De 30 a 120", "From 30 to 120", "Từ 30 đến 120", "De 30 a 120")
+K("ex.sec_hud", "ESTADO EN PANTALLA", "ON-SCREEN STATUS", "TRẠNG THÁI TRÊN MÀN HÌNH", "ESTADO NA TELA")
+K("ex.hud", "HUD de estado", "Status HUD", "HUD trạng thái", "HUD de estado")
+K("ex.hud_d", "FPS, ping, memoria y tiempo en una esquina", "FPS, ping, memory and time in a corner", "FPS, ping, bộ nhớ và thời gian ở góc", "FPS, ping, memória e tempo em um canto")
+K("ex.hud_c", "Esquina", "Corner", "Góc", "Canto")
+K("ex.hud_c_d", "Dónde se muestra", "Where it is shown", "Nơi hiển thị", "Onde é mostrado")
+K("ex.c_tl", "Arriba izq.", "Top left", "Trên trái", "Sup. esq.")
+K("ex.c_tr", "Arriba der.", "Top right", "Trên phải", "Sup. dir.")
+K("ex.c_bl", "Abajo izq.", "Bottom left", "Dưới trái", "Inf. esq.")
+K("ex.c_br", "Abajo der.", "Bottom right", "Dưới phải", "Inf. dir.")
+K("ex.hud_o", "Opacidad (%)", "Opacity (%)", "Độ đục (%)", "Opacidade (%)")
+K("ex.hud_o_d", "Fondo del HUD", "HUD background", "Nền của HUD", "Fundo do HUD")
+K("ex.style2", "Más estilos", "More styles", "Thêm kiểu", "Mais estilos")
+K("ex.style2_d", "Otras formas de mira", "Other crosshair shapes", "Các hình dạng khác", "Outras formas de mira")
+K("cx.s_x", "X", "X", "X", "X")
+K("cx.s_square", "Cuadro", "Square", "Ô vuông", "Quadrado")
+K("ex.pulse", "Pulso al hacer clic", "Pulse on click", "Nhấp nháy khi click", "Pulso ao clicar")
+K("ex.pulse_d", "La mira crece un instante al disparar", "The crosshair grows briefly when you fire", "Tâm ngắm phóng to chốc lát khi bắn", "A mira cresce por um instante ao atirar")
+K("ak.on", "Tecla automática activada: %s cada %d ms", "Auto key on: %s every %d ms", "Đã bật tự động nhấn phím: %s mỗi %d ms", "Tecla automática ligada: %s a cada %d ms")
+K("ak.off", "Tecla automática desactivada", "Auto key off", "Đã tắt tự động nhấn phím", "Tecla automática desligada")
+K("ex.m_seq", "Secuencia", "Sequence", "Chuỗi", "Sequência")
+K("ex.pts", "Secuencia de puntos", "Point sequence", "Chuỗi điểm", "Sequência de pontos")
+K("ex.pts_d", "%d puntos guardados (máx. 8)", "%d points saved (max. 8)", "Đã lưu %d điểm (tối đa 8)", "%d pontos salvos (máx. 8)")
+K("ex.pts_add", "Añadir", "Add", "Thêm", "Adicionar")
+K("ex.pts_c", "Borrar puntos", "Clear points", "Xóa điểm", "Limpar pontos")
+K("ex.pts_c_d", "Vacía la secuencia de puntos", "Empties the point sequence", "Xóa chuỗi điểm", "Esvazia a sequência de pontos")
+K("ex.pts_c_btn", "Borrar", "Clear", "Xóa", "Limpar")
+K("ck.pt_add", "Punto %d añadido: %d, %d", "Point %d added: %d, %d", "Đã thêm điểm %d: %d, %d", "Ponto %d adicionado: %d, %d")
+K("ex.sec_win", "VENTANA", "WINDOW", "CỬA SỔ", "JANELA")
+K("ex.uikey", "Tecla para mostrar u ocultar", "Show/hide hotkey", "Phím hiện/ẩn", "Tecla para mostrar/ocultar")
+K("ex.uikey_d", "Abre o esconde la ventana de MultiLoader", "Opens or hides the MultiLoader window", "Mở hoặc ẩn cửa sổ MultiLoader", "Abre ou esconde a janela do MultiLoader")
+K("ex.sec_goal", "META DE MONEDAS", "CURRENCY GOAL", "MỤC TIÊU TIỀN TỆ", "META DE MOEDAS")
+K("ex.goal", "Avisar al llegar a la meta", "Alert when the goal is reached", "Báo khi đạt mục tiêu", "Avisar ao atingir a meta")
+K("ex.goal_d", "Envía un aviso por webhook cuando la moneda llega al valor", "Sends a webhook alert when the currency reaches the value", "Gửi thông báo webhook khi tiền tệ đạt giá trị", "Envia um aviso por webhook quando a moeda atinge o valor")
+K("ex.goal_c", "Moneda", "Currency", "Tiền tệ", "Moeda")
+K("ex.goal_c_ph", "Nombre de la moneda (ver pestaña Monedas)", "Currency name (see the Currencies tab)", "Tên tiền tệ (xem tab Tiền tệ)", "Nome da moeda (veja a aba Moedas)")
+K("ex.goal_t", "Meta", "Goal", "Mục tiêu", "Meta")
+K("ex.goal_t_ph", "Ej: 1000000 o 5m", "e.g. 1000000 or 5m", "VD: 1000000 hoặc 5m", "Ex: 1000000 ou 5m")
+K("ex.goal_s", "Detener clics y teclas", "Stop clicks and keys", "Dừng click và phím", "Parar cliques e teclas")
+K("ex.goal_s_d", "Al llegar apaga el autoclicker y la tecla automática", "On reaching it, turns off the autoclicker and auto key", "Khi đạt sẽ tắt tự động click và phím", "Ao atingir, desliga o autoclicker e a tecla automática")
+K("gl.hit", "Meta alcanzada: %s llegó a %s (meta %s)", "Goal reached: %s hit %s (goal %s)", "Đạt mục tiêu: %s đạt %s (mục tiêu %s)", "Meta atingida: %s chegou a %s (meta %s)")
 K("e.reason_dc", "desconexión", "disconnection", "mất kết nối", "desconexão")
 K("e.reason_fail", "falló la ejecución de %s", "execution of %s failed", "việc chạy %s thất bại", "a execução de %s falhou")
 K("e.reason_retry", "reintento tras fallo de teletransporte", "retry after teleport failure", "thử lại sau khi dịch chuyển thất bại", "nova tentativa após falha de teletransporte")
@@ -371,7 +431,7 @@ K("u.pick_script", "Selecciona un script de la lista para probarlo", "Select a s
 K("u.script_deleted", "Script eliminado", "Script deleted", "Đã xóa script", "Script excluído")
 K("u.need_game3", "Selecciona un juego en la pestaña Scripts primero", "Select a game in the Scripts tab first", "Hãy chọn một game trong tab Script trước", "Selecione um jogo na aba Scripts primeiro")
 K("u.not_current", "Este no es el juego actual (%s), puede no funcionar", "This is not the current game (%s), it may not work", "Đây không phải game hiện tại (%s), có thể không chạy", "Este não é o jogo atual (%s), pode não funcionar")
-K("u.minimized", "Ventana minimizada (toca el botón flotante o RightShift para abrirla)", "Window minimized (tap the floating button or RightShift to open it)", "Đã thu nhỏ cửa sổ (chạm nút nổi hoặc RightShift để mở)", "Janela minimizada (toque no botão flutuante ou RightShift para abrir)")
+K("u.minimized", "Ventana minimizada (toca el botón flotante o %s para abrirla)", "Window minimized (tap the floating button or %s to open it)", "Đã thu nhỏ cửa sổ (chạm nút nổi hoặc %s để mở)", "Janela minimizada (toque no botão flutuante ou %s para abrir)")
 K("u.autorun", "Autoejecutando %d script(s) para el juego %s", "Auto-running %d script(s) for game %s", "Đang tự chạy %d script cho game %s", "Autoexecutando %d script(s) para o jogo %s")
 K("u.unlinked", [[Este lugar (%s) no está vinculado a ningún juego. En Scripts, selecciona el perfil y pulsa "Vincular aquí"]], [[This place (%s) is not linked to any game. In Scripts, select the profile and press "Link here"]], [[Place này (%s) chưa được liên kết với game nào. Trong tab Script, chọn hồ sơ rồi nhấn "Liên kết tại đây"]], [[Este lugar (%s) não está vinculado a nenhum jogo. Em Scripts, selecione o perfil e toque em "Vincular aqui"]])
 K("u.autorun_off", "La autoejecución está desactivada", "Auto-run is turned off", "Tự chạy đang tắt", "A autoexecução está desativada")
@@ -691,6 +751,17 @@ local function sanitize(data)
     local ck = type(data.clicker) == "table" and data.clicker or {}
     local ch = type(data.crosshair) == "table" and data.crosshair or {}
     local af = type(data.afkActive) == "table" and data.afkActive or {}
+    local ak = type(data.autokey) == "table" and data.autokey or {}
+    local cm = type(data.camera) == "table" and data.camera or {}
+    local hd = type(data.hud) == "table" and data.hud or {}
+    local gl = type(data.goal) == "table" and data.goal or {}
+    local function keyName(v, d)
+        if type(v) == "string" and v:match("^%w+$") then
+            local ok, e = pcall(function() return Enum.KeyCode[v] end)
+            if ok and e then return v end
+        end
+        return d
+    end
     local out = {
         version = 5,
         autorun = data.autorun ~= false,
@@ -731,17 +802,47 @@ local function sanitize(data)
         clicker = {
             enabled = ck.enabled == true,
             cps = clamp(math.floor(tonumber(ck.cps) or 20), 1, 200),
-            mode = (ck.mode == "center" or ck.mode == "fixed") and ck.mode or "mouse",
+            mode = (ck.mode == "center" or ck.mode == "fixed" or ck.mode == "points") and ck.mode or "mouse",
             button = ck.button == 2 and 2 or 1,
             key = (type(ck.key) == "string" and ck.key:match("^%w+$") and pcall(function() return Enum.KeyCode[ck.key] end)
                 and Enum.KeyCode[ck.key] ~= nil) and ck.key or "F6",
             x = tonumber(ck.x), y = tonumber(ck.y),
             humanize = ck.humanize == true,
             pauseOnUi = ck.pauseOnUi ~= false,
+            trigger = ck.trigger == "hold" and "hold" or "toggle",
+            points = (function()
+                local pts = {}
+                for _, pt in ipairs(type(ck.points) == "table" and ck.points or {}) do
+                    if #pts < 8 and type(pt) == "table" and tonumber(pt.x) and tonumber(pt.y) then
+                        pts[#pts + 1] = { x = tonumber(pt.x), y = tonumber(pt.y) }
+                    end
+                end
+                return pts
+            end)(),
+            stopMin = clamp(math.floor(tonumber(ck.stopMin) or 0), 0, 720),
+        },
+        autokey = {
+            enabled = ak.enabled == true,
+            key = keyName(ak.key, "E"),
+            toggleKey = keyName(ak.toggleKey, "F7"),
+            ms = clamp(math.floor(tonumber(ak.ms) or 1000), 50, 60000),
+        },
+        uiKey = keyName(data.uiKey, "RightShift"),
+        goal = {
+            enabled = gl.enabled == true,
+            currency = type(gl.currency) == "string" and gl.currency:sub(1, 40) or "",
+            target = clamp(tonumber(gl.target) or 0, 0, 1e15),
+            stop = gl.stop == true,
+        },
+        camera = { enabled = cm.enabled == true, fov = clamp(math.floor(tonumber(cm.fov) or 70), 30, 120) },
+        hud = {
+            enabled = hd.enabled == true,
+            corner = (hd.corner == "tl" or hd.corner == "bl" or hd.corner == "br") and hd.corner or "tr",
+            opacity = clamp(math.floor(tonumber(hd.opacity) or 85), 20, 100),
         },
         crosshair = {
             enabled = ch.enabled == true,
-            style = (ch.style == "crossdot" or ch.style == "dot" or ch.style == "circle" or ch.style == "tshape") and ch.style or "cross",
+            style = (ch.style == "crossdot" or ch.style == "dot" or ch.style == "circle" or ch.style == "tshape" or ch.style == "x" or ch.style == "square") and ch.style or "cross",
             color = (type(ch.color) == "string" and ch.color:match("^#%x%x%x%x%x%x$")) and ch.color:upper() or "#00FF66",
             size = clamp(math.floor(tonumber(ch.size) or 10), 2, 80),
             thickness = clamp(math.floor(tonumber(ch.thickness) or 2), 1, 8),
@@ -751,6 +852,7 @@ local function sanitize(data)
             outline = ch.outline ~= false,
             ox = clamp(math.floor(tonumber(ch.ox) or 0), -300, 300),
             oy = clamp(math.floor(tonumber(ch.oy) or 0), -300, 300),
+            pulse = ch.pulse == true,
             lockedOnly = ch.lockedOnly == true,
             hideCursor = ch.hideCursor == true,
         },
@@ -885,7 +987,7 @@ end
 -- y MultiLoader/account_<UserId>.json (propio de cada cuenta: rendimiento, rejoin, estadísticas, etc.)
 local CfgIO = {}
 CfgIO.account = { "autorun", "autoMinimize", "blur", "censor", "ovInfo", "perfAuto", "perfWhite", "fpsCap",
-    "waitChar", "persist", "selfPath", "rejoin", "perf", "stats", "sstats", "curOv", "clicker", "crosshair", "afkActive", "antiAfk", "freeze", "schedule", "label" }
+    "waitChar", "persist", "selfPath", "rejoin", "perf", "stats", "sstats", "curOv", "clicker", "crosshair", "afkActive", "autokey", "camera", "hud", "goal", "uiKey", "antiAfk", "freeze", "schedule", "label" }
 CfgIO.shared = { "version", "theme", "lang", "useCache", "compat", "byUniverse", "detectExternal",
     "fuse", "webhook", "games" }
 
@@ -1395,7 +1497,7 @@ local function detectExternal(s)
         for _, c in ipairs(getContainers()) do
             pcall(function()
                 for _, d in ipairs(c:GetChildren()) do
-                    if d:IsA("ScreenGui") and not seen[d] and d.Name ~= "MultiLoaderUI" and d.Name ~= "MLOverlay" and d.Name ~= "MLCrosshair"
+                    if d:IsA("ScreenGui") and not seen[d] and d.Name ~= "MultiLoaderUI" and d.Name ~= "MLOverlay" and d.Name ~= "MLCrosshair" and d.Name ~= "MLHud"
                         and normName(d.Name) == norm then
                         found[#found + 1] = d; seen[d] = true
                         why = why or ("gui:" .. d.Name)
@@ -2574,7 +2676,7 @@ function Perf.iconByName(name)
             if i > 4000 then break end
             if (x:IsA("ImageLabel") or x:IsA("ImageButton")) and x.Image ~= "" and x.ImageTransparency < 1
                 and x.Name:lower():find(key, 1, true)
-                and not x:FindFirstAncestor("MultiLoaderUI") and not x:FindFirstAncestor("MLOverlay") and not x:FindFirstAncestor("MLCrosshair") then
+                and not x:FindFirstAncestor("MultiLoaderUI") and not x:FindFirstAncestor("MLOverlay") and not x:FindFirstAncestor("MLCrosshair") and not x:FindFirstAncestor("MLHud") then
                 found = x.Image
                 break
             end
@@ -2633,7 +2735,7 @@ function Cur.scan()
             for i, d in ipairs(pg:GetDescendants()) do
                 pcall(function()
                     if guis < 80 and (d:IsA("TextLabel") or d:IsA("TextButton"))
-                        and not d:FindFirstAncestor("MultiLoaderUI") and not d:FindFirstAncestor("MLOverlay") and not d:FindFirstAncestor("MLCrosshair") then
+                        and not d:FindFirstAncestor("MultiLoaderUI") and not d:FindFirstAncestor("MLOverlay") and not d:FindFirstAncestor("MLCrosshair") and not d:FindFirstAncestor("MLHud") then
                         local txt = d.Text
                         if type(txt) == "string" and #txt <= 20 and txt:match("^[%s$]*%d[%d,%.]*%s*%a?%a?%s*$") then
                             local v = parseNum(txt)
@@ -2691,7 +2793,7 @@ end
 ---------------------------------------------------------------------
 -- Autoclicker interno y mira personalizada
 ---------------------------------------------------------------------
-local Click, Cross = { acc = 0 }, {}
+local Click, Cross, Extra = { acc = 0, cb = {} }, {}, {}
 pcall(function() Click.vim = game:GetService("VirtualInputManager") end)
 
 function Click.pos()
@@ -2702,6 +2804,10 @@ function Click.pos()
         return vs.X / 2, vs.Y / 2
     elseif c.mode == "fixed" and c.x and c.y then
         return c.x, c.y
+    elseif c.mode == "points" and #c.points > 0 then
+        Click.pidx = (Click.pidx or 0) % #c.points + 1 -- cada clic va al siguiente punto
+        local pt = c.points[Click.pidx]
+        return pt.x, pt.y
     end
     local m = UIS:GetMouseLocation()
     return m.X, m.Y
@@ -2744,14 +2850,19 @@ function Click.toggle(v)
         return log("error", "ck.no_input")
     end
     c.enabled = v
-    Click.acc = 0
+    Click.acc, Click.held = 0, false
+    if v then Click.startedAt = os.clock() end
     saveConfig()
     if v then log("ok", "ck.on", c.cps) else log("info", "ck.off") end
 end
 
 svcConnect(RunService.Heartbeat, function(dt)
     local c = cfg.clicker
-    if not (c.enabled and alive()) then Click.acc = 0; return end
+    if not (c.enabled and alive()) or (c.trigger == "hold" and not Click.held) then Click.acc = 0; return end
+    if c.stopMin > 0 and c.trigger ~= "hold" and Click.startedAt and os.clock() - Click.startedAt > c.stopMin * 60 then
+        Click.toggle(false)
+        return
+    end
     if c.pauseOnUi and Click.blocked() then Click.acc = 0; return end
     local interval = 1 / c.cps
     if c.humanize then interval = interval * (0.75 + math.random() * 0.5) end
@@ -2766,22 +2877,53 @@ end)
 svcConnect(UIS.InputBegan, function(input, gp)
     local t = input.UserInputType
     if t == Enum.UserInputType.Keyboard then
-        if Click.capKey then
-            Click.capKey = false
-            cfg.clicker.key = input.KeyCode.Name
+        local tgt = Click.capKey
+        if tgt then -- capturando una tecla desde Ajustes
+            Click.capKey = nil
+            local name = input.KeyCode.Name
+            if tgt == "clicker" then cfg.clicker.key = name
+            elseif tgt == "uiKey" then cfg.uiKey = name
+            elseif tgt == "akKey" then cfg.autokey.key = name
+            else cfg.autokey.toggleKey = name end
             saveConfig()
-            log("info", "ck.key_set", cfg.clicker.key)
-            if Click.onKey then pcall(Click.onKey) end
+            log("info", "ck.key_set", name)
+            local cb = Click.cb[tgt]
+            if cb then pcall(cb) end
             return
         end
-        if not gp and input.KeyCode.Name == cfg.clicker.key then Click.toggle() end
-    elseif t == Enum.UserInputType.MouseButton1 and Click.capPos and not gp then
-        Click.capPos = false
-        local m = UIS:GetMouseLocation()
-        cfg.clicker.x, cfg.clicker.y, cfg.clicker.mode = math.floor(m.X), math.floor(m.Y), "fixed"
-        saveConfig()
-        log("ok", "ck.pt_set", cfg.clicker.x, cfg.clicker.y)
-        if Click.onPoint then pcall(Click.onPoint) end
+        if gp then return end
+        local name = input.KeyCode.Name
+        if name == cfg.clicker.key then
+            if cfg.clicker.trigger == "hold" then Click.held = cfg.clicker.enabled else Click.toggle() end
+        end
+        if name == cfg.autokey.toggleKey then Extra.toggleKey() end
+    elseif t == Enum.UserInputType.MouseButton1 then
+        if cfg.crosshair.pulse and not gp then Cross.pulse() end
+        if Click.capPos and not gp then
+            local mode = Click.capPos
+            Click.capPos = false
+            local m = UIS:GetMouseLocation()
+            local x, y = math.floor(m.X), math.floor(m.Y)
+            if mode == "add" then
+                local pts = cfg.clicker.points
+                if #pts < 8 then
+                    pts[#pts + 1] = { x = x, y = y }
+                    cfg.clicker.mode = "points"
+                    log("ok", "ck.pt_add", #pts, x, y)
+                end
+            else
+                cfg.clicker.x, cfg.clicker.y, cfg.clicker.mode = x, y, "fixed"
+                log("ok", "ck.pt_set", x, y)
+            end
+            saveConfig()
+            if Click.onPoint then pcall(Click.onPoint) end
+        end
+    end
+end)
+
+svcConnect(UIS.InputEnded, function(input)
+    if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode.Name == cfg.clicker.key then
+        Click.held = false
     end
 end)
 
@@ -2813,8 +2955,12 @@ function Cross.render()
     root.Name, root.AnchorPoint, root.Position = "Root", Vector2.new(0.5, 0.5), UDim2.new(0.5, c.ox, 0.5, c.oy)
     root.Size, root.BackgroundTransparency, root.Active, root.Parent = UDim2.fromOffset(0, 0), 1, false, g
 
-    local function bar(w, h, x, y, round)
+    local us = Instance.new("UIScale")
+    us.Parent, Cross.scale = root, us
+
+    local function bar(w, h, x, y, round, rot)
         local f = Instance.new("Frame")
+        if rot then f.Rotation = rot end
         f.AnchorPoint, f.Position, f.Size = Vector2.new(0.5, 0.5), UDim2.fromOffset(x, y), UDim2.fromOffset(w, h)
         f.BackgroundColor3, f.BackgroundTransparency, f.BorderSizePixel, f.Active = col, tr, 0, false
         f.Parent = root
@@ -2835,18 +2981,31 @@ function Cross.render()
     elseif style == "tshape" then
         bar(t, L, 0, gp + L / 2)
         bar(L, t, -(gp + L / 2), 0); bar(L, t, gp + L / 2, 0)
-    elseif style == "circle" then
+    elseif style == "x" then
+        local o = (gp + L / 2) * 0.7071
+        bar(t, L, o, -o, false, 45); bar(t, L, -o, o, false, 45)
+        bar(t, L, -o, -o, false, -45); bar(t, L, o, o, false, -45)
+    elseif style == "circle" or style == "square" then
         local r = L + gp
         local ring = Instance.new("Frame")
         ring.AnchorPoint, ring.Position, ring.Size = Vector2.new(0.5, 0.5), UDim2.fromOffset(0, 0), UDim2.fromOffset(r * 2, r * 2)
         ring.BackgroundTransparency, ring.BorderSizePixel, ring.Active, ring.Parent = 1, 0, false, root
-        local u = Instance.new("UICorner")
-        u.CornerRadius, u.Parent = UDim.new(1, 0), ring
+        if style == "circle" then
+            local u = Instance.new("UICorner")
+            u.CornerRadius, u.Parent = UDim.new(1, 0), ring
+        end
         local st = Instance.new("UIStroke")
         st.Thickness, st.Color, st.Transparency, st.Parent = t, col, tr, ring
     end
     if style == "dot" then bar(math.max(d, 2), math.max(d, 2), 0, 0, true)
-    elseif (style == "crossdot" or style == "circle") and d > 0 then bar(d, d, 0, 0, true) end
+    elseif (style == "crossdot" or style == "circle" or style == "square" or style == "x") and d > 0 then bar(d, d, 0, 0, true) end
+end
+
+function Cross.pulse()
+    local sc = Cross.scale
+    if not (sc and sc.Parent) then return end
+    sc.Scale = 1.45
+    TweenService:Create(sc, TweenInfo.new(0.14, Enum.EasingStyle.Quad, Enum.EasingDirection.Out), { Scale = 1 }):Play()
 end
 
 function Cross.destroy()
@@ -2868,6 +3027,158 @@ task.spawn(function()
             if UIS.MouseIconEnabled then UIS.MouseIconEnabled = false; Cross.cursorHidden = true end
         elseif Cross.cursorHidden then
             UIS.MouseIconEnabled = true; Cross.cursorHidden = false
+        end
+    end
+end)
+
+-- Tecla automática: repite una tecla (por ejemplo E para recoger o interactuar)
+function Extra.press(name)
+    local kc = Enum.KeyCode[name]
+    if not (Click.vim and kc) then return end
+    Click.vim:SendKeyEvent(true, kc, false, game)
+    task.wait()
+    Click.vim:SendKeyEvent(false, kc, false, game)
+end
+
+function Extra.toggleKey(v)
+    local a = cfg.autokey
+    if v == nil then v = not a.enabled end
+    if v and not Click.vim then
+        a.enabled = false
+        return log("error", "ck.no_input")
+    end
+    a.enabled = v
+    saveConfig()
+    if v then log("ok", "ak.on", a.key, a.ms) else log("info", "ak.off") end
+end
+
+task.spawn(function()
+    local last = 0
+    while alive() do
+        task.wait(0.03)
+        local a = cfg.autokey
+        if a.enabled and os.clock() - last >= a.ms / 1000 then
+            last = os.clock()
+            pcall(Extra.press, a.key)
+        end
+    end
+end)
+
+-- Campo de visión: se mantiene aunque el juego lo cambie; al apagarlo se restaura el original
+svcConnect(RunService.RenderStepped, function()
+    local c = cfg.camera
+    local cam = workspace.CurrentCamera
+    if not cam then return end
+    if c.enabled then
+        if Extra.fovOrig == nil then Extra.fovOrig = cam.FieldOfView end
+        if cam.FieldOfView ~= c.fov then cam.FieldOfView = c.fov end
+    elseif Extra.fovOrig then
+        cam.FieldOfView = Extra.fovOrig
+        Extra.fovOrig = nil
+    end
+end)
+
+-- HUD de estado en una esquina (útil con muchas cuentas abiertas)
+function Extra.hudBuild()
+    if Extra.hudGui and Extra.hudGui.Parent then return end
+    local g = Instance.new("ScreenGui")
+    g.Name, g.ResetOnSpawn, g.IgnoreGuiInset, g.DisplayOrder = "MLHud", false, true, 99999
+    g.ZIndexBehavior = Enum.ZIndexBehavior.Sibling
+    parentGui(g)
+    local f = Instance.new("Frame")
+    f.Name, f.AutomaticSize, f.BorderSizePixel, f.BackgroundColor3, f.Active = "Box", Enum.AutomaticSize.XY, 0, Color3.new(0, 0, 0), false
+    f.Parent = g
+    local u = Instance.new("UICorner")
+    u.CornerRadius, u.Parent = UDim.new(0, 8), f
+    local pad = Instance.new("UIPadding")
+    pad.PaddingTop, pad.PaddingBottom, pad.PaddingLeft, pad.PaddingRight = UDim.new(0, 6), UDim.new(0, 6), UDim.new(0, 8), UDim.new(0, 8)
+    pad.Parent = f
+    local l = Instance.new("TextLabel")
+    l.Name, l.BackgroundTransparency, l.AutomaticSize, l.Font = "Txt", 1, Enum.AutomaticSize.XY, Enum.Font.GothamMedium
+    l.TextSize, l.TextColor3, l.TextXAlignment, l.Text = 12, Color3.new(1, 1, 1), Enum.TextXAlignment.Left, ""
+    l.Parent = f
+    Extra.hudGui, Extra.hudBox, Extra.hudTxt = g, f, l
+end
+
+function Extra.destroy()
+    if Extra.hudGui then pcall(function() Extra.hudGui:Destroy() end); Extra.hudGui = nil end
+    if Extra.fovOrig and workspace.CurrentCamera then
+        pcall(function() workspace.CurrentCamera.FieldOfView = Extra.fovOrig end)
+        Extra.fovOrig = nil
+    end
+end
+
+task.spawn(function()
+    while alive() do
+        task.wait(0.5)
+        local c = cfg.hud
+        if c.enabled then
+            pcall(function()
+                Extra.hudBuild()
+                local right, bottom = c.corner == "tr" or c.corner == "br", c.corner == "bl" or c.corner == "br"
+                local f = Extra.hudBox
+                f.AnchorPoint = Vector2.new(right and 1 or 0, bottom and 1 or 0)
+                f.Position = UDim2.new(right and 1 or 0, right and -8 or 8, bottom and 1 or 0, bottom and -8 or 44)
+                f.BackgroundTransparency = 1 - (c.opacity / 100) * 0.75
+                local lines = {
+                    string.format("FPS %d | Ping %d ms | %d MB", metrics.fps, metrics.ping, metrics.mem),
+                    fmtTime(os.clock() - SESSION_T0),
+                }
+                if cfg.clicker.enabled then
+                    lines[#lines + 1] = string.format("Click %d CPS%s", cfg.clicker.cps,
+                        (cfg.clicker.trigger == "hold" and not Click.held) and " (hold)" or "")
+                end
+                if cfg.autokey.enabled then
+                    lines[#lines + 1] = string.format("Key %s / %d ms", cfg.autokey.key, cfg.autokey.ms)
+                end
+                Extra.hudTxt.Text = table.concat(lines, "\n")
+            end)
+        elseif Extra.hudGui then
+            pcall(function() Extra.hudGui:Destroy() end)
+            Extra.hudGui, Extra.hudBox, Extra.hudTxt = nil, nil, nil
+        end
+    end
+end)
+
+-- Meta de monedas: avisa (y opcionalmente detiene clics y teclas) cuando una moneda llega al valor
+function Extra.parseAmount(str)
+    local t = tostring(str):lower():gsub("[,%s]", "")
+    local num, suf = t:match("^([%d%.]+)([kmbt]?)$")
+    num = tonumber(num)
+    if not num then return nil end
+    local mult = { k = 1e3, m = 1e6, b = 1e9, t = 1e12 }
+    return num * (mult[suf] or 1)
+end
+
+task.spawn(function()
+    local hit = false
+    while alive() do
+        task.wait(15)
+        local g = cfg.goal
+        if g.enabled and g.currency ~= "" and g.target > 0 then
+            local ok, items = pcall(Cur.snapshot)
+            if ok and type(items) == "table" then
+                local want = g.currency:lower()
+                for _, it in ipairs(items) do
+                    if it.value and (tostring(it.internalName):lower() == want or tostring(it.displayName):lower() == want) then
+                        if it.value >= g.target then
+                            if not hit then
+                                hit = true
+                                notify("info", log("ok", "gl.hit", tostring(it.displayName), fmtNum(it.value), fmtNum(g.target)))
+                                if g.stop then
+                                    if cfg.clicker.enabled then Click.toggle(false) end
+                                    if cfg.autokey.enabled then Extra.toggleKey(false) end
+                                end
+                            end
+                        else
+                            hit = false -- si baja, vuelve a avisar al alcanzarla de nuevo
+                        end
+                        break
+                    end
+                end
+            end
+        else
+            hit = false
         end
     end
 end)
@@ -3275,7 +3586,7 @@ def("hideui", 2, {
         local pg = LP:FindFirstChildOfClass("PlayerGui")
         if not pg then return end
         local function hide(g)
-            if g:IsA("ScreenGui") and g.Name ~= "MultiLoaderUI" and g.Name ~= "MLOverlay" and g.Name ~= "MLCrosshair" then
+            if g:IsA("ScreenGui") and g.Name ~= "MultiLoaderUI" and g.Name ~= "MLOverlay" and g.Name ~= "MLCrosshair" and g.Name ~= "MLHud" then
                 setProp(store, g, "Enabled", false)
             end
         end
@@ -3901,6 +4212,7 @@ local function cleanupAll()
     svc = {}
     pcall(Perf.shutdown)
     pcall(Cross.destroy)
+    pcall(Extra.destroy)
     closeUI()
     env.__ML_CLEANUP = nil
 end
@@ -4824,16 +5136,21 @@ local function buildExtras(page, ctx)
 
     StepRow(T("ex.cps"), T("ex.cps_d"), function() return ck.cps end, function(v) ck.cps = v end, 5, 5, 200)
     ChoiceRow(T("ex.mode"), T("ex.mode_d"), {
-        { key = "mouse", label = T("ex.m_mouse") }, { key = "center", label = T("ex.m_center") }, { key = "fixed", label = T("ex.m_fixed") },
+        { key = "mouse", label = T("ex.m_mouse") }, { key = "center", label = T("ex.m_center") },
+        { key = "fixed", label = T("ex.m_fixed") }, { key = "points", label = T("ex.m_seq") },
     }, ck.mode, function(key) ck.mode = key; saveConfig(); ctx.rebuild("extras") end, 78)
     ChoiceRow(T("ex.button"), T("ex.button_d"), {
         { key = 1, label = T("ex.b_left") }, { key = 2, label = T("ex.b_right") },
     }, ck.button, function(key) ck.button = key; saveConfig(); ctx.rebuild("extras") end, 78)
+    ChoiceRow(T("ex.trigger"), T("ex.trigger_d"), {
+        { key = "toggle", label = T("ex.t_toggle") }, { key = "hold", label = T("ex.t_hold") },
+    }, ck.trigger, function(key) ck.trigger = key; Click.held = false; saveConfig(); ctx.rebuild("extras") end, 90)
+    StepRow(T("ex.stop"), T("ex.stop_d"), function() return ck.stopMin end, function(v) ck.stopMin = v end, 5, 0, 720)
     ActionRow(T("ex.key"), T("ex.key_d"), ck.key, function(b)
-        Click.capKey = true
+        Click.capKey = "clicker"
         b.Text = T("ex.key_press")
-        Click.onKey = function() b.Text = cfg.clicker.key end
-        task.delay(8, function() if Click.capKey then Click.capKey = false; b.Text = cfg.clicker.key end end)
+        Click.cb.clicker = function() b.Text = cfg.clicker.key end
+        task.delay(8, function() if Click.capKey == "clicker" then Click.capKey = nil; b.Text = cfg.clicker.key end end)
     end)
     local ptText = function()
         return (ck.x and ck.y) and string.format("%d, %d", ck.x, ck.y) or T("ex.point_none")
@@ -4843,6 +5160,19 @@ local function buildExtras(page, ctx)
         d.Text = T("ex.point_wait")
         Click.onPoint = function() d.Text = ptText() end
         task.delay(15, function() if Click.capPos then Click.capPos = false; d.Text = ptText() end end)
+    end)
+    ActionRow(T("ex.pts"), T("ex.pts_d", #ck.points), T("ex.pts_add"), function(b, d)
+        if #ck.points >= 8 then return end
+        Click.capPos = "add"
+        d.Text = T("ex.point_wait")
+        Click.onPoint = function() d.Text = T("ex.pts_d", #ck.points) end
+        task.delay(15, function() if Click.capPos == "add" then Click.capPos = false; d.Text = T("ex.pts_d", #ck.points) end end)
+    end)
+    ActionRow(T("ex.pts_c"), T("ex.pts_c_d"), T("ex.pts_c_btn"), function()
+        for i = #ck.points, 1, -1 do ck.points[i] = nil end
+        Click.pidx = 0
+        saveConfig()
+        ctx.rebuild("extras")
     end)
     ToggleRow(T("ex.humanize"), T("ex.humanize_d"), function() return ck.humanize end, function(v) ck.humanize = v end)
     ToggleRow(T("ex.pauseui"), T("ex.pauseui_d"), function() return ck.pauseOnUi end, function(v) ck.pauseOnUi = v end)
@@ -4854,14 +5184,75 @@ local function buildExtras(page, ctx)
     StepRow(T("ex.afk_every"), T("ex.afk_every_d"), function() return af.every end, function(v) af.every = v end, 15, 15, 300)
     ToggleRow(T("ex.afk_jump"), T("ex.afk_jump_d"), function() return af.jump end, function(v) af.jump = v end)
 
+    -- ===== Tecla automática =====
+    local ak = cfg.autokey
+    Section(T("ex.sec_key"))
+    local akRow = Card(page, { Size = UDim2.new(1, 0, 0, 44), LayoutOrder = ord() })
+    Lbl(akRow, T("ex.ak"), 12, P.Text, F.Med, { Position = UDim2.fromOffset(12, 6), Size = UDim2.new(1, -70, 0, 16), TextTruncate = Enum.TextTruncate.AtEnd })
+    Lbl(akRow, T("ex.ak_d"), 10, P.Faint, F.Body, { Position = UDim2.fromOffset(12, 23), Size = UDim2.new(1, -70, 0, 14), TextTruncate = Enum.TextTruncate.AtEnd })
+    switches[#switches + 1] = Switch(akRow, UDim2.new(1, -12, 0.5, 0), function() return cfg.autokey.enabled end,
+        function(v) Extra.toggleKey(v) end)
+    ActionRow(T("ex.ak_key"), T("ex.ak_key_d"), ak.key, function(b)
+        Click.capKey = "akKey"
+        b.Text = T("ex.key_press")
+        Click.cb.akKey = function() b.Text = cfg.autokey.key end
+        task.delay(8, function() if Click.capKey == "akKey" then Click.capKey = nil; b.Text = cfg.autokey.key end end)
+    end)
+    ActionRow(T("ex.ak_tog"), T("ex.ak_tog_d"), ak.toggleKey, function(b)
+        Click.capKey = "akToggle"
+        b.Text = T("ex.key_press")
+        Click.cb.akToggle = function() b.Text = cfg.autokey.toggleKey end
+        task.delay(8, function() if Click.capKey == "akToggle" then Click.capKey = nil; b.Text = cfg.autokey.toggleKey end end)
+    end)
+    StepRow(T("ex.ak_ms"), T("ex.ak_ms_d"), function() return ak.ms end, function(v) ak.ms = v end, 100, 100, 10000)
+
+    -- ===== Cámara =====
+    local cm = cfg.camera
+    Section(T("ex.sec_cam"))
+    ToggleRow(T("ex.fov"), T("ex.fov_d"), function() return cm.enabled end, function(v) cm.enabled = v end)
+    StepRow(T("ex.fov_v"), T("ex.fov_v_d"), function() return cm.fov end, function(v) cm.fov = v end, 5, 30, 120)
+
+    -- ===== HUD =====
+    local hd = cfg.hud
+    Section(T("ex.sec_hud"))
+    ToggleRow(T("ex.hud"), T("ex.hud_d"), function() return hd.enabled end, function(v) hd.enabled = v end)
+    ChoiceRow(T("ex.hud_c"), T("ex.hud_c_d"), {
+        { key = "tl", label = T("ex.c_tl") }, { key = "tr", label = T("ex.c_tr") },
+        { key = "bl", label = T("ex.c_bl") }, { key = "br", label = T("ex.c_br") },
+    }, hd.corner, function(key) hd.corner = key; saveConfig(); ctx.rebuild("extras") end, 84)
+    StepRow(T("ex.hud_o"), T("ex.hud_o_d"), function() return hd.opacity end, function(v) hd.opacity = v end, 10, 20, 100)
+
+    -- ===== Meta de monedas =====
+    local gl = cfg.goal
+    Section(T("ex.sec_goal"))
+    ToggleRow(T("ex.goal"), T("ex.goal_d"), function() return gl.enabled end, function(v) gl.enabled = v end)
+    FieldRow(T("ex.goal_c"), T("ex.goal_c_ph"), function() return gl.currency end, function(v) gl.currency = v:sub(1, 40) end)
+    FieldRow(T("ex.goal_t"), T("ex.goal_t_ph"),
+        function() return gl.target > 0 and string.format("%.0f", gl.target) or "" end,
+        function(v) gl.target = Extra.parseAmount(v) or gl.target end)
+    ToggleRow(T("ex.goal_s"), T("ex.goal_s_d"), function() return gl.stop end, function(v) gl.stop = v end)
+
+    -- ===== Ventana =====
+    Section(T("ex.sec_win"))
+    ActionRow(T("ex.uikey"), T("ex.uikey_d"), cfg.uiKey, function(b)
+        Click.capKey = "uiKey"
+        b.Text = T("ex.key_press")
+        Click.cb.uiKey = function() b.Text = cfg.uiKey end
+        task.delay(8, function() if Click.capKey == "uiKey" then Click.capKey = nil; b.Text = cfg.uiKey end end)
+    end)
+
     -- ===== Mira =====
     local ch = cfg.crosshair
     Section(T("ex.sec_cross"))
     ToggleRow(T("ex.cross"), T("ex.cross_d"), function() return ch.enabled end, function(v) ch.enabled = v; R() end)
     ChoiceRow(T("ex.style"), T("ex.style_d"), {
         { key = "cross", label = T("cx.s_cross") }, { key = "crossdot", label = T("cx.s_crossdot") },
-        { key = "dot", label = T("cx.s_dot") }, { key = "circle", label = T("cx.s_circle") }, { key = "tshape", label = T("cx.s_tshape") },
+        { key = "dot", label = T("cx.s_dot") }, { key = "circle", label = T("cx.s_circle") },
     }, ch.style, function(key) ch.style = key; saveConfig(); R(); ctx.rebuild("extras") end, 74)
+    ChoiceRow(T("ex.style2"), T("ex.style2_d"), {
+        { key = "tshape", label = T("cx.s_tshape") }, { key = "x", label = T("cx.s_x") }, { key = "square", label = T("cx.s_square") },
+    }, ch.style, function(key) ch.style = key; saveConfig(); R(); ctx.rebuild("extras") end, 74)
+    ToggleRow(T("ex.pulse"), T("ex.pulse_d"), function() return ch.pulse end, function(v) ch.pulse = v end)
 
     -- Colores rápidos y código propio
     local swRow = Card(page, { Size = UDim2.new(1, 0, 0, 44), LayoutOrder = ord() })
@@ -5433,7 +5824,7 @@ buildUI = function(startTab)
     afterAutoRun = function()
         if cfg.autoMinimize and curGui == gui then
             setHidden(true)
-            log("info", "u.minimized")
+            log("info", "u.minimized", cfg.uiKey)
         end
     end
 
@@ -5442,7 +5833,7 @@ buildUI = function(startTab)
     fab.MouseButton1Click:Connect(function() setHidden(false) end)
     btnClose.MouseButton1Click:Connect(closeUI)
     connect(UIS.InputBegan, function(i, gp)
-        if not gp and i.KeyCode == Enum.KeyCode.RightShift then setHidden(card.Visible) end
+        if not gp and i.KeyCode.Name == cfg.uiKey then setHidden(card.Visible) end
     end)
 
     -- Estado inicial
