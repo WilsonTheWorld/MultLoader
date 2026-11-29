@@ -79,11 +79,9 @@ local LIM = {
     WARMUP = 2.5,  -- espera inicial para que el autoexec del executor termine de cargar
     WATCH_COOLDOWN = 20,  -- segundos mínimos entre relanzamientos del vigilante por script
     WATCH_MAX = 5,  -- relanzamientos máximos del vigilante por script
-    REJOIN_RELEASE = 25,
+    REJOIN_RELEASE = 25,  -- segundos para liberar el control de rejoin si no pasó nada
     TP_WINDOW = 30,        -- si pasado este tiempo seguimos en el mismo servidor, el teletransporte falló
     CANCEL_COOLDOWN = 30,  -- tras cancelar un rejoin no se vuelve a programar de inmediato
-  -- segundos para liberar el control de rejoin si no pasó nada
-    FUSE_COOLDOWN = 6 * 3600,  -- tras este tiempo un script con fusible vuelve a intentarse solo
     WAITFOR_MAX = 45,  -- segundos máximos esperando la condición "waitFor" de un script
 }
 
@@ -335,6 +333,53 @@ K("ex.goal_t_ph", "Ej: 1000000 o 5m", "e.g. 1000000 or 5m", "VD: 1000000 hoặc 
 K("ex.goal_s", "Detener clics y teclas", "Stop clicks and keys", "Dừng click và phím", "Parar cliques e teclas")
 K("ex.goal_s_d", "Al llegar apaga el autoclicker y la tecla automática", "On reaching it, turns off the autoclicker and auto key", "Khi đạt sẽ tắt tự động click và phím", "Ao atingir, desliga o autoclicker e a tecla automática")
 K("gl.hit", "Meta alcanzada: %s llegó a %s (meta %s)", "Goal reached: %s hit %s (goal %s)", "Đạt mục tiêu: %s đạt %s (mục tiêu %s)", "Meta atingida: %s chegou a %s (meta %s)")
+K("set.freeze_f", "FPS de congelamiento", "Freeze FPS", "FPS khi treo", "FPS de travamento")
+K("set.freeze_f_d", "Se considera congelado con este FPS o menos", "Counts as frozen at this FPS or lower", "Coi là treo khi FPS bằng hoặc thấp hơn", "Considera travado com este FPS ou menos")
+K("set.freeze_mem", "Memoria máxima (MB)", "Maximum memory (MB)", "Bộ nhớ tối đa (MB)", "Memória máxima (MB)")
+K("set.freeze_mem_d", "0 = apagado; reconecta si se supera durante 1 min", "0 = off; reconnects if exceeded for 1 min", "0 = tắt; kết nối lại nếu vượt quá 1 phút", "0 = desligado; reconecta se exceder por 1 min")
+K("set.fuse_h", "Pausa del fusible (h)", "Fuse pause (h)", "Thời gian nghỉ của cầu chì (giờ)", "Pausa do fusível (h)")
+K("set.fuse_h_d", "Tiempo antes de reintentar un script con fusible", "Time before retrying a fused script", "Thời gian trước khi thử lại script bị ngắt", "Tempo antes de tentar de novo um script com fusível")
+K("set.hook_fail", "Avisar de fallos", "Alert on failures", "Báo khi script lỗi", "Avisar de falhas")
+K("set.hook_fail_d", "Cuando un script falla", "When a script fails", "Khi một script bị lỗi", "Quando um script falha")
+K("set.hook_limit", "Avisar de límites", "Alert on limits", "Báo khi chạm giới hạn", "Avisar de limites")
+K("set.hook_limit_d", "Rejoin, vigilante, fusible y congelamiento", "Rejoin, watcher, fuse and freeze", "Rejoin, giám sát, cầu chì và treo", "Rejoin, vigia, fusível e travamento")
+K("set.hook_dc", "Avisar de desconexiones", "Alert on disconnections", "Báo khi mất kết nối", "Avisar de desconexões")
+K("set.hook_dc_d", "Cuando la cuenta pierde la conexión", "When the account loses connection", "Khi tài khoản mất kết nối", "Quando a conta perde a conexão")
+K("ex.sec_move", "MOVIMIENTO", "MOVEMENT", "DI CHUYỂN", "MOVIMENTO")
+K("ex.speed", "Velocidad", "Speed", "Tốc độ", "Velocidade")
+K("ex.speed_d", "Cambia la velocidad al caminar", "Changes your walking speed", "Thay đổi tốc độ đi bộ", "Muda a velocidade ao andar")
+K("ex.speed_v", "Valor de velocidad", "Speed value", "Giá trị tốc độ", "Valor da velocidade")
+K("ex.speed_v_d", "Lo normal es 16", "The default is 16", "Mặc định là 16", "O normal é 16")
+K("ex.jump", "Salto", "Jump", "Nhảy", "Pulo")
+K("ex.jump_d", "Cambia la fuerza del salto", "Changes your jump strength", "Thay đổi lực nhảy", "Muda a força do pulo")
+K("ex.jump_v", "Valor de salto", "Jump value", "Giá trị nhảy", "Valor do pulo")
+K("ex.jump_v_d", "Lo normal es 50", "The default is 50", "Mặc định là 50", "O normal é 50")
+K("ex.zoom", "Zoom sin límite", "Unlimited zoom", "Zoom không giới hạn", "Zoom sem limite")
+K("ex.zoom_d", "Quita el límite para alejar la cámara", "Removes the camera zoom-out limit", "Bỏ giới hạn kéo xa camera", "Remove o limite para afastar a câmera")
+K("ex.zoom_v", "Distancia máxima", "Maximum distance", "Khoảng cách tối đa", "Distância máxima")
+K("ex.zoom_v_d", "En studs", "In studs", "Tính bằng stud", "Em studs")
+K("ex.tp", "TP con clic derecho", "Right-click teleport", "Dịch chuyển bằng chuột phải", "TP com clique direito")
+K("ex.tp_d", "Toca el clic derecho para ir al punto señalado", "Tap right-click to go to the pointed spot", "Chạm chuột phải để đến điểm chỉ", "Toque o clique direito para ir ao ponto indicado")
+K("ex.tp_mode", "Modo del TP", "Teleport mode", "Chế độ dịch chuyển", "Modo do TP")
+K("ex.tp_mode_d", "Cómo se activa", "How it is triggered", "Cách kích hoạt", "Como é ativado")
+K("ex.tp_tap", "Toque", "Tap", "Chạm", "Toque")
+K("ex.tp_ctrl", "Ctrl+clic", "Ctrl+click", "Ctrl+click", "Ctrl+clique")
+K("ex.sec_pos", "POSICIÓN GUARDADA", "SAVED POSITION", "VỊ TRÍ ĐÃ LƯU", "POSIÇÃO SALVA")
+K("ex.pos_save", "Guardar posición", "Save position", "Lưu vị trí", "Salvar posição")
+K("ex.pos_go", "Volver a la posición", "Return to position", "Quay lại vị trí", "Voltar à posição")
+K("ex.pos_none", "Sin posición guardada en este juego", "No position saved in this game", "Chưa lưu vị trí trong game này", "Sem posição salva neste jogo")
+K("ex.pos_btn_save", "Guardar", "Save", "Lưu", "Salvar")
+K("ex.pos_btn_go", "Ir", "Go", "Đi", "Ir")
+K("ex.pos_back", "Volver al reaparecer", "Return on respawn", "Quay lại khi hồi sinh", "Voltar ao reaparecer")
+K("ex.pos_back_d", "Tras morir vuelve al punto guardado", "After dying, goes back to the saved spot", "Sau khi chết sẽ quay lại điểm đã lưu", "Depois de morrer volta ao ponto salvo")
+K("mv.saved", "Posición guardada para este juego", "Position saved for this game", "Đã lưu vị trí cho game này", "Posição salva para este jogo")
+K("mv.went", "Teletransportado a la posición guardada", "Teleported to the saved position", "Đã dịch chuyển đến vị trí đã lưu", "Teletransportado para a posição salva")
+K("mv.none", "No hay personaje o posición guardada", "No character or saved position", "Không có nhân vật hoặc vị trí đã lưu", "Sem personagem ou posição salva")
+K("ex.only", "Solo en juegos activados", "Only in enabled games", "Chỉ trong game đã bật", "Só em jogos ativados")
+K("ex.only_d", "El movimiento solo actúa donde tú lo actives", "Movement only works where you enable it", "Di chuyển chỉ hoạt động ở nơi bạn bật", "O movimento só age onde você ativar")
+K("ex.here", "Activar en este juego", "Enable in this game", "Bật trong game này", "Ativar neste jogo")
+K("ex.here_d", "Para el juego donde estás ahora", "For the game you are in right now", "Cho game bạn đang chơi", "Para o jogo em que você está agora")
+K("mv.off", "Activa primero el movimiento en este juego (Extras > Movimiento)", "Enable movement in this game first (Extras > Movement)", "Hãy bật di chuyển trong game này trước (Tiện ích > Di chuyển)", "Ative primeiro o movimento neste jogo (Extras > Movimento)")
 K("e.reason_dc", "desconexión", "disconnection", "mất kết nối", "desconexão")
 K("e.reason_fail", "falló la ejecución de %s", "execution of %s failed", "việc chạy %s thất bại", "a execução de %s falhou")
 K("e.reason_retry", "reintento tras fallo de teletransporte", "retry after teleport failure", "thử lại sau khi dịch chuyển thất bại", "nova tentativa após falha de teletransporte")
@@ -755,6 +800,9 @@ local function sanitize(data)
     local cm = type(data.camera) == "table" and data.camera or {}
     local hd = type(data.hud) == "table" and data.hud or {}
     local gl = type(data.goal) == "table" and data.goal or {}
+    local mvd = type(data.move) == "table" and data.move or {}
+    local function sub(t) return type(t) == "table" and t or {} end
+    local msp, mjp, mzm, mtp = sub(mvd.speed), sub(mvd.jump), sub(mvd.zoom), sub(mvd.tp)
     local function keyName(v, d)
         if type(v) == "string" and v:match("^%w+$") then
             local ok, e = pcall(function() return Enum.KeyCode[v] end)
@@ -789,7 +837,7 @@ local function sanitize(data)
             fail = w.fail ~= false, limit = w.limit ~= false, dc = w.dc ~= false,
             report = clamp(math.floor(tonumber(w.report) or 0), 0, 1440),
         },
-        fuse = { enabled = fu.enabled ~= false, max = clamp(math.floor(tonumber(fu.max) or 3), 1, 20) },
+        fuse = { enabled = fu.enabled ~= false, max = clamp(math.floor(tonumber(fu.max) or 3), 1, 20), hours = clamp(math.floor(tonumber(fu.hours) or 6), 1, 48) },
         freeze = {
             enabled = fz.enabled == true,
             minutes = clamp(math.floor(tonumber(fz.minutes) or 4), 1, 60),
@@ -828,6 +876,32 @@ local function sanitize(data)
             ms = clamp(math.floor(tonumber(ak.ms) or 1000), 50, 60000),
         },
         uiKey = keyName(data.uiKey, "RightShift"),
+        move = {
+            speed = { enabled = msp.enabled == true, value = clamp(math.floor(tonumber(msp.value) or 32), 8, 300) },
+            jump = { enabled = mjp.enabled == true, value = clamp(math.floor(tonumber(mjp.value) or 60), 20, 300) },
+            zoom = { enabled = mzm.enabled == true, max = clamp(math.floor(tonumber(mzm.max) or 500), 50, 10000) },
+            tp = { enabled = mtp.enabled == true, mode = mtp.mode == "ctrl" and "ctrl" or "tap" },
+            back = mvd.back == true,
+            only = mvd.only ~= false, -- por defecto solo actúa en los juegos que se activen
+            allow = (function()
+                local out, n = {}, 0
+                for k, v in pairs(sub(mvd.allow)) do
+                    if n < 40 and type(k) == "string" and v == true then n = n + 1; out[k] = true end
+                end
+                return out
+            end)(),
+            pos = (function()
+                local out, n = {}, 0
+                for k, v in pairs(sub(mvd.pos)) do
+                    if n < 40 and type(k) == "string" and type(v) == "table"
+                        and tonumber(v.x) and tonumber(v.y) and tonumber(v.z) then
+                        n = n + 1
+                        out[k] = { x = tonumber(v.x), y = tonumber(v.y), z = tonumber(v.z) }
+                    end
+                end
+                return out
+            end)(),
+        },
         goal = {
             enabled = gl.enabled == true,
             currency = type(gl.currency) == "string" and gl.currency:sub(1, 40) or "",
@@ -987,7 +1061,7 @@ end
 -- y MultiLoader/account_<UserId>.json (propio de cada cuenta: rendimiento, rejoin, estadísticas, etc.)
 local CfgIO = {}
 CfgIO.account = { "autorun", "autoMinimize", "blur", "censor", "ovInfo", "perfAuto", "perfWhite", "fpsCap",
-    "waitChar", "persist", "selfPath", "rejoin", "perf", "stats", "sstats", "curOv", "clicker", "crosshair", "afkActive", "autokey", "camera", "hud", "goal", "uiKey", "antiAfk", "freeze", "schedule", "label" }
+    "waitChar", "persist", "selfPath", "rejoin", "perf", "stats", "sstats", "curOv", "clicker", "crosshair", "afkActive", "autokey", "camera", "hud", "goal", "uiKey", "move", "antiAfk", "freeze", "schedule", "label" }
 CfgIO.shared = { "version", "theme", "lang", "useCache", "compat", "byUniverse", "detectExternal",
     "fuse", "webhook", "games" }
 
@@ -1614,7 +1688,7 @@ local function runScript(s, force)
     -- Fusible: un script que falló varias veces seguidas se omite hasta probarlo a mano
     if force then
         ss.streak = 0
-    elseif cfg.fuse.enabled and (ss.streak or 0) >= cfg.fuse.max and os.time() - (ss.tf or 0) < LIM.FUSE_COOLDOWN then
+    elseif cfg.fuse.enabled and (ss.streak or 0) >= cfg.fuse.max and os.time() - (ss.tf or 0) < cfg.fuse.hours * 3600 then
         log("warn", "e.fuse_skip", s.name, ss.streak)
         return nil
     end
@@ -2920,12 +2994,16 @@ svcConnect(UIS.InputBegan, function(input, gp)
             saveConfig()
             if Click.onPoint then pcall(Click.onPoint) end
         end
+    elseif t == Enum.UserInputType.MouseButton2 then
+        Extra.rmbDown(gp)
     end
 end)
 
 svcConnect(UIS.InputEnded, function(input)
     if input.UserInputType == Enum.UserInputType.Keyboard and input.KeyCode.Name == cfg.clicker.key then
         Click.held = false
+    elseif input.UserInputType == Enum.UserInputType.MouseButton2 then
+        Extra.rmbUp()
     end
 end)
 
@@ -3059,7 +3137,7 @@ end
 task.spawn(function()
     local last = 0
     while alive() do
-        task.wait(0.03)
+        task.wait(cfg.autokey.enabled and 0.03 or 0.5) -- apagada, casi no consume
         local a = cfg.autokey
         if a.enabled and os.clock() - last >= a.ms / 1000 then
             last = os.clock()
@@ -3071,6 +3149,7 @@ end)
 -- Campo de visión: se mantiene aunque el juego lo cambie; al apagarlo se restaura el original
 svcConnect(RunService.RenderStepped, function()
     local c = cfg.camera
+    if not c.enabled and Extra.fovOrig == nil then return end
     local cam = workspace.CurrentCamera
     if not cam then return end
     if c.enabled then
@@ -3105,6 +3184,7 @@ function Extra.hudBuild()
 end
 
 function Extra.destroy()
+    Extra.restoreMove()
     if Extra.hudGui then pcall(function() Extra.hudGui:Destroy() end); Extra.hudGui = nil end
     if Extra.fovOrig and workspace.CurrentCamera then
         pcall(function() workspace.CurrentCamera.FieldOfView = Extra.fovOrig end)
@@ -3185,6 +3265,161 @@ task.spawn(function()
             hit = false
         end
     end
+end)
+
+-- Movimiento: velocidad, salto, zoom sin límite, TP con clic derecho y posición guardada
+function Extra.humanoid()
+    local ch = LP.Character
+    return ch and ch:FindFirstChildOfClass("Humanoid"), ch and ch:FindFirstChild("HumanoidRootPart")
+end
+
+Extra.horig, Extra.corig = {}, {}
+
+function Extra.restoreMove()
+    pcall(function()
+        local ho = Extra.horig
+        if ho.hum and ho.hum.Parent then
+            if ho.speed ~= nil then ho.hum.WalkSpeed = ho.speed end
+            if ho.jump ~= nil then
+                if ho.usePower then ho.hum.JumpPower = ho.jump else ho.hum.JumpHeight = ho.jump end
+            end
+        end
+        Extra.horig = {}
+        local co = Extra.corig
+        if co.max ~= nil then
+            LP.CameraMaxZoomDistance, LP.CameraMinZoomDistance, LP.CameraMode = co.max, co.min, co.mode
+        end
+        Extra.corig = {}
+    end)
+end
+
+function Extra.gameKey() return currentGameKey() or tostring(game.PlaceId) end
+
+-- ¿Está activo el movimiento en este juego? (se consulta como máximo una vez por segundo)
+function Extra.moveOn()
+    local m = cfg.move
+    if not m.only then return true end
+    local now = os.clock()
+    if now - (Extra.moveT or -9) > 1 then
+        Extra.moveT = now
+        Extra.moveV = m.allow[Extra.gameKey()] == true
+    end
+    return Extra.moveV
+end
+
+svcConnect(RunService.Heartbeat, function()
+    local m = cfg.move
+    local on = Extra.moveOn()
+    local anyOn = on and (m.speed.enabled or m.jump.enabled or m.zoom.enabled)
+    -- sin nada activo y nada que restaurar, no se hace ningún trabajo
+    if not anyOn and Extra.horig.speed == nil and Extra.horig.jump == nil and Extra.corig.max == nil then return end
+    pcall(function()
+        local hum = Extra.humanoid()
+        if hum then
+            local ho = Extra.horig
+            if ho.hum ~= hum then Extra.horig = { hum = hum }; ho = Extra.horig end -- personaje nuevo: valores propios
+            if on and m.speed.enabled then
+                if ho.speed == nil then ho.speed = hum.WalkSpeed end
+                if hum.WalkSpeed ~= m.speed.value then hum.WalkSpeed = m.speed.value end
+            elseif ho.speed ~= nil then
+                hum.WalkSpeed = ho.speed; ho.speed = nil
+            end
+            if on and m.jump.enabled then
+                if ho.jump == nil then
+                    ho.usePower = hum.UseJumpPower
+                    ho.jump = ho.usePower and hum.JumpPower or hum.JumpHeight
+                end
+                if hum.UseJumpPower then
+                    if hum.JumpPower ~= m.jump.value then hum.JumpPower = m.jump.value end
+                else
+                    local h = m.jump.value * m.jump.value / (2 * workspace.Gravity)
+                    if math.abs(hum.JumpHeight - h) > 0.01 then hum.JumpHeight = h end
+                end
+            elseif ho.jump ~= nil then
+                if ho.usePower then hum.JumpPower = ho.jump else hum.JumpHeight = ho.jump end
+                ho.jump = nil
+            end
+        end
+        local co = Extra.corig
+        if on and m.zoom.enabled then
+            if co.max == nil then co.max, co.min, co.mode = LP.CameraMaxZoomDistance, LP.CameraMinZoomDistance, LP.CameraMode end
+            if LP.CameraMaxZoomDistance ~= m.zoom.max then LP.CameraMaxZoomDistance = m.zoom.max end
+            if LP.CameraMinZoomDistance ~= 0.5 then LP.CameraMinZoomDistance = 0.5 end
+            if LP.CameraMode ~= Enum.CameraMode.Classic then LP.CameraMode = Enum.CameraMode.Classic end
+        elseif co.max ~= nil then
+            LP.CameraMaxZoomDistance, LP.CameraMinZoomDistance, LP.CameraMode = co.max, co.min, co.mode
+            Extra.corig = {}
+        end
+    end)
+end)
+
+-- raw = true: va exactamente a esa posición; si no, se eleva un poco para no quedar dentro del suelo
+function Extra.tpTo(pos, raw)
+    local _, root = Extra.humanoid()
+    if not root then return false end
+    local target = raw and pos or (pos + Vector3.new(0, 3, 0))
+    root.CFrame = CFrame.new(target) * (root.CFrame - root.CFrame.Position) -- conserva hacia dónde mira
+    root.AssemblyLinearVelocity = Vector3.zero
+    return true
+end
+
+function Extra.mouseHit()
+    local cam = workspace.CurrentCamera
+    if not cam then return nil end
+    local m = UIS:GetMouseLocation()
+    local ray = cam:ViewportPointToRay(m.X, m.Y)
+    local params = RaycastParams.new()
+    params.FilterType = Enum.RaycastFilterType.Exclude
+    params.FilterDescendantsInstances = { LP.Character }
+    local res = workspace:Raycast(ray.Origin, ray.Direction * 5000, params)
+    return res and (res.Position + res.Normal * 2) or nil
+end
+
+-- Un "toque" del clic derecho (rápido y sin mover el mouse) teletransporta; mantenerlo sigue girando la cámara
+function Extra.rmbDown(gp)
+    if gp or os.clock() - (Click.lastFire or 0) < 0.06 then Extra.rmb = nil; return end
+    Extra.rmb = { t = os.clock(), p = UIS:GetMouseLocation() }
+end
+
+function Extra.rmbUp()
+    local d, tp = Extra.rmb, cfg.move.tp
+    Extra.rmb = nil
+    if not (d and tp.enabled and Extra.moveOn()) then return end
+    if tp.mode == "ctrl" then
+        if not (UIS:IsKeyDown(Enum.KeyCode.LeftControl) or UIS:IsKeyDown(Enum.KeyCode.RightControl)) then return end
+    elseif os.clock() - d.t > 0.25 or (UIS:GetMouseLocation() - d.p).Magnitude > 6 then
+        return
+    end
+    local pos = Extra.mouseHit()
+    if pos then Extra.tpTo(pos) end
+end
+
+function Extra.savePos()
+    local _, root = Extra.humanoid()
+    if not root then return log("warn", "mv.none") end
+    local p = root.Position
+    cfg.move.pos[tostring(game.PlaceId)] = { x = p.X, y = p.Y, z = p.Z }
+    saveConfig()
+    log("ok", "mv.saved")
+    return true
+end
+
+function Extra.goPos()
+    if not Extra.moveOn() then return log("warn", "mv.off") end
+    local sp = cfg.move.pos[tostring(game.PlaceId)]
+    if not (sp and Extra.tpTo(Vector3.new(sp.x, sp.y, sp.z), true)) then return log("warn", "mv.none") end
+    log("ok", "mv.went")
+    return true
+end
+
+-- Al reaparecer, vuelve al punto guardado (útil para seguir farmeando en el mismo sitio)
+svcConnect(LP.CharacterAdded, function(ch)
+    if not (cfg.move.back and Extra.moveOn() and cfg.move.pos[tostring(game.PlaceId)]) then return end
+    task.spawn(function()
+        ch:WaitForChild("HumanoidRootPart", 10)
+        task.wait(1.5) -- deja que el juego termine de colocar al personaje
+        if alive() and LP.Character == ch then Extra.goPos() end
+    end)
 end)
 
 local function ovColors()
@@ -5210,6 +5445,36 @@ local function buildExtras(page, ctx)
     end)
     StepRow(T("ex.ak_ms"), T("ex.ak_ms_d"), function() return ak.ms end, function(v) ak.ms = v end, 100, 100, 10000)
 
+    -- ===== Movimiento =====
+    local mv = cfg.move
+    Section(T("ex.sec_move"))
+    ToggleRow(T("ex.only"), T("ex.only_d"), function() return mv.only end, function(v) mv.only = v; Extra.moveT = nil end)
+    ToggleRow(T("ex.here"), T("ex.here_d"),
+        function() return mv.allow[Extra.gameKey()] == true end,
+        function(v) mv.allow[Extra.gameKey()] = v or nil; Extra.moveT = nil end)
+    ToggleRow(T("ex.speed"), T("ex.speed_d"), function() return mv.speed.enabled end, function(v) mv.speed.enabled = v end)
+    StepRow(T("ex.speed_v"), T("ex.speed_v_d"), function() return mv.speed.value end, function(v) mv.speed.value = v end, 4, 8, 300)
+    ToggleRow(T("ex.jump"), T("ex.jump_d"), function() return mv.jump.enabled end, function(v) mv.jump.enabled = v end)
+    StepRow(T("ex.jump_v"), T("ex.jump_v_d"), function() return mv.jump.value end, function(v) mv.jump.value = v end, 5, 20, 300)
+    ToggleRow(T("ex.zoom"), T("ex.zoom_d"), function() return mv.zoom.enabled end, function(v) mv.zoom.enabled = v end)
+    StepRow(T("ex.zoom_v"), T("ex.zoom_v_d"), function() return mv.zoom.max end, function(v) mv.zoom.max = v end, 100, 100, 10000)
+    ToggleRow(T("ex.tp"), T("ex.tp_d"), function() return mv.tp.enabled end, function(v) mv.tp.enabled = v end)
+    ChoiceRow(T("ex.tp_mode"), T("ex.tp_mode_d"), {
+        { key = "tap", label = T("ex.tp_tap") }, { key = "ctrl", label = T("ex.tp_ctrl") },
+    }, mv.tp.mode, function(key) mv.tp.mode = key; saveConfig(); ctx.rebuild("extras") end, 90)
+
+    -- ===== Posición guardada =====
+    Section(T("ex.sec_pos"))
+    local function posText()
+        local sp = mv.pos[tostring(game.PlaceId)]
+        return sp and string.format("%d, %d, %d", sp.x, sp.y, sp.z) or T("ex.pos_none")
+    end
+    ActionRow(T("ex.pos_save"), posText(), T("ex.pos_btn_save"), function(b, d)
+        if Extra.savePos() then d.Text = posText() end
+    end)
+    ActionRow(T("ex.pos_go"), posText(), T("ex.pos_btn_go"), function() Extra.goPos() end)
+    ToggleRow(T("ex.pos_back"), T("ex.pos_back_d"), function() return mv.back end, function(v) mv.back = v end)
+
     -- ===== Cámara =====
     local cm = cfg.camera
     Section(T("ex.sec_cam"))
@@ -5421,10 +5686,16 @@ local function buildSettings(page, ctx)
         function() return cfg.fuse.enabled end, function(v) cfg.fuse.enabled = v end)
     StepRow(T("set.fuse_n"), T("set.fuse_n_d"),
         function() return cfg.fuse.max end, function(v) cfg.fuse.max = v end, 1, 1, 20)
+    StepRow(T("set.fuse_h"), T("set.fuse_h_d"),
+        function() return cfg.fuse.hours end, function(v) cfg.fuse.hours = v end, 1, 1, 48)
     ToggleRow(T("set.freeze"), T("set.freeze_d"),
         function() return cfg.freeze.enabled end, function(v) cfg.freeze.enabled = v end)
     StepRow(T("set.freeze_m"), T("set.freeze_m_d"),
         function() return cfg.freeze.minutes end, function(v) cfg.freeze.minutes = v end, 1, 1, 60)
+    StepRow(T("set.freeze_f"), T("set.freeze_f_d"),
+        function() return cfg.freeze.fps end, function(v) cfg.freeze.fps = v end, 1, 0, 30)
+    StepRow(T("set.freeze_mem"), T("set.freeze_mem_d"),
+        function() return cfg.freeze.mem end, function(v) cfg.freeze.mem = v end, 250, 0, 16000)
     ToggleRow(T("set.sched"), T("set.sched_d"),
         function() return cfg.schedule.enabled end, function(v) cfg.schedule.enabled = v end)
     StepRow(T("set.sched_h"), T("set.sched_h_d"),
@@ -5433,6 +5704,12 @@ local function buildSettings(page, ctx)
     Section(T("set.sec_hook"))
     ToggleRow(T("set.hook"), T("set.hook_d"),
         function() return cfg.webhook.enabled end, function(v) cfg.webhook.enabled = v end)
+    ToggleRow(T("set.hook_fail"), T("set.hook_fail_d"),
+        function() return cfg.webhook.fail end, function(v) cfg.webhook.fail = v end)
+    ToggleRow(T("set.hook_limit"), T("set.hook_limit_d"),
+        function() return cfg.webhook.limit end, function(v) cfg.webhook.limit = v end)
+    ToggleRow(T("set.hook_dc"), T("set.hook_dc_d"),
+        function() return cfg.webhook.dc end, function(v) cfg.webhook.dc = v end)
     FieldRow(T("set.hook_l"), T("set.hook_url"),
         function() return cfg.webhook.url end, function(v) cfg.webhook.url = v end)
     FieldRow(T("set.label"), T("set.label_ph"),
